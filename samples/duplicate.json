@@ -1,0 +1,13 @@
+{
+  "legalName": "Northridge Industrial Services Pvt Ltd",
+  "country": "IN",
+  "registrationId": "DEMO-REG-7192",
+  "taxId": "27NRTGS4821K1Z4",
+  "bankRef": "DEMO-ACCT-7192",
+  "email": "accounts@northridge.example",
+  "docs": {
+    "registration": "Document type: Company registration\nRegistered name: Northridge Industrial Services Pvt Ltd\nJurisdiction: India\nRegistration number: DEMO-REG-7192\n",
+    "tax": "Document type: Tax registration\nLegal name: Northridge Industrial Services Pvt Ltd\nCountry: IN\nTax ID: 27NRTGS4821K1Z4\n",
+    "bank": "Document type: Bank confirmation\nAccount holder: Northridge Industrial Services Pvt Ltd\nAccount reference: DEMO-ACCT-7192\n"
+  }
+}

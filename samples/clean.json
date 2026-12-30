@@ -1,0 +1,13 @@
+{
+  "legalName": "Asterfield Components Pvt Ltd",
+  "country": "IN",
+  "registrationId": "DEMO-REG-4061",
+  "taxId": "27ASTFC6204K1Z7",
+  "bankRef": "DEMO-ACCT-4061",
+  "email": "accounts@asterfield.example",
+  "docs": {
+    "registration": "Document type: Company registration\nRegistered name: Asterfield Components Pvt Ltd\nJurisdiction: India\nRegistration number: DEMO-REG-4061\n",
+    "tax": "Document type: Tax registration\nLegal name: Asterfield Components Pvt Ltd\nCountry: IN\nTax ID: 27ASTFC6204K1Z7\n",
+    "bank": "Document type: Bank confirmation\nAccount holder: Asterfield Components Pvt Ltd\nAccount reference: DEMO-ACCT-4061\n"
+  }
+}

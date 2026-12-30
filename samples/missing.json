@@ -1,0 +1,13 @@
+{
+  "legalName": "Birchstone Packaging Pvt Ltd",
+  "country": "IN",
+  "registrationId": "DEMO-REG-4062",
+  "taxId": "27BIRSP6205K1Z8",
+  "bankRef": "DEMO-ACCT-4062",
+  "email": "accounts@birchstone.example",
+  "docs": {
+    "registration": "Document type: Company registration\nRegistered name: Birchstone Packaging Pvt Ltd\nJurisdiction: India\nRegistration number: DEMO-REG-4062\n",
+    "tax": "Document type: Tax registration\nLegal name: Birchstone Packaging Pvt Ltd\nCountry: IN\nTax ID: 27BIRSP6205K1Z8\n",
+    "bank": ""
+  }
+}

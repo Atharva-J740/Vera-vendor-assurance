@@ -1,0 +1,1 @@
+{"name":"vera-vendor-assurance","version":"1.1.0","private":true,"type":"module","author":"Atharva Jagadale","scripts":{"test":"node --test tests/*.test.mjs","build":"node build-offline.mjs index.html","start":"python -m http.server 8000 --directory dist"},"description":"A transparent local-first vendor onboarding case study."}
